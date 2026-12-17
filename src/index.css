@@ -144,6 +144,14 @@ button, .btn-link {
 button.secondary { background: #475569; }
 button.danger { background: #dc2626; }
 
+/* Green Save/Update button */
+button[type="submit"] {
+  background: #16a34a;
+}
+button[type="submit"]:hover {
+  background: #15803d;
+}
+
 .msg { padding: 10px 12px; border-radius: 4px; font-weight: bold; }
 .msg-ok { background: #0f2e1c; color: #4ade80; border: 1px solid #1e7a3a; }
 .msg-error { background: #3a1419; color: #f87171; border: 1px solid #b00020; }
